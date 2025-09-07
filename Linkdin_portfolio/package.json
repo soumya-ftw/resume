@@ -1,0 +1,13 @@
+{
+  "name": "soumya-portfolio",
+  "version": "1.0.0",
+  "description": "Soumya Nayak's Portfolio Website",
+  "main": "index.html",
+  "scripts": {
+    "build": "echo 'Static site - no build needed'",
+    "start": "echo 'Static site - open index.html in browser'"
+  },
+  "keywords": ["portfolio", "website", "static"],
+  "author": "Soumya Nayak",
+  "license": "MIT"
+}

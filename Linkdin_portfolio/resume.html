@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Soumya Ranjan Nayak - Resume</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .resume-page {
+      background: #0d0d0d;
+      color: #ffffff;
+      min-height: 100vh;
+    }
+    
+    .resume-container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+    
+    .resume-header {
+      text-align: center;
+      margin-bottom: 40px;
+      padding: 30px;
+      background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);
+      border-radius: 15px;
+      border: 1px solid #333;
+    }
+    
+    .resume-header h1 {
+      font-size: 36px;
+      color: #f94f4f;
+      margin-bottom: 10px;
+    }
+    
+    .resume-header .title {
+      font-size: 20px;
+      color: #ccc;
+      margin-bottom: 20px;
+    }
+    
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+      margin-top: 20px;
+    }
+    
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: #aaa;
+      font-size: 14px;
+    }
+    
+    .resume-content {
+      display: grid;
+      grid-template-columns: 1fr 300px;
+      gap: 40px;
+      margin-top: 30px;
+    }
+    
+    .main-content {
+      background: #1a1a1a;
+      padding: 30px;
+      border-radius: 15px;
+      border: 1px solid #333;
+    }
+    
+    .sidebar {
+      background: #1a1a1a;
+      padding: 30px;
+      border-radius: 15px;
+      border: 1px solid #333;
+      height: fit-content;
+    }
+    
+    .section {
+      margin-bottom: 30px;
+    }
+    
+    .section h2 {
+      color: #f94f4f;
+      font-size: 24px;
+      margin-bottom: 20px;
+      border-bottom: 2px solid #f94f4f;
+      padding-bottom: 10px;
+    }
+    
+    .section h3 {
+      color: #f94f4f;
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
+    
+    .section p, .section li {
+      color: #ddd;
+      line-height: 1.6;
+      margin-bottom: 8px;
+    }
+    
+    .experience-item {
+      margin-bottom: 25px;
+      padding: 20px;
+      background: #2a2a2a;
+      border-radius: 10px;
+      border-left: 4px solid #f94f4f;
+    }
+    
+    .job-title {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 5px;
+    }
+    
+    .job-title h4 {
+      color: #f94f4f;
+      margin: 0;
+    }
+    
+    .date {
+      color: #aaa;
+      font-size: 14px;
+    }
+    
+    .company {
+      color: #ccc;
+      font-style: italic;
+      margin-bottom: 10px;
+    }
+    
+    .skills-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 10px;
+    }
+    
+    .skill-tag {
+      background: #2a2a2a;
+      color: #f94f4f;
+      padding: 5px 12px;
+      border-radius: 15px;
+      font-size: 12px;
+      border: 1px solid #f94f4f;
+    }
+    
+    .education-item {
+      margin-bottom: 20px;
+      padding: 15px;
+      background: #2a2a2a;
+      border-radius: 8px;
+    }
+    
+    .back-btn {
+      display: inline-block;
+      margin-bottom: 20px;
+      padding: 10px 20px;
+      background: #f94f4f;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+    
+    .back-btn:hover {
+      background: #e03e3e;
+    }
+    
+    @media (max-width: 768px) {
+      .resume-content {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+      
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+      
+      .job-title {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+      }
+    }
+  </style>
+</head>
+<body class="resume-page">
+  <div class="resume-container">
+    <a href="index.html" class="back-btn">← Back to Portfolio</a>
+    
+    <div class="resume-header">
+      <h1>Soumya Ranjan Nayak</h1>
+      <p class="title">Software Developer & Web Developer</p>
+      <div class="contact-grid">
+        <div class="contact-item">
+          <span>📧</span>
+          <span>your-email@example.com</span>
+        </div>
+        <div class="contact-item">
+          <span>📱</span>
+          <span>+91-XXXXXXXXXX</span>
+        </div>
+        <div class="contact-item">
+          <span>📍</span>
+          <span>Your City, State, India</span>
+        </div>
+        <div class="contact-item">
+          <span>🔗</span>
+          <span>linkedin.com/in/yourprofile</span>
+        </div>
+        <div class="contact-item">
+          <span>💻</span>
+          <span>github.com/yourusername</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="resume-content">
+      <div class="main-content">
+        <div class="section">
+          <h2>Professional Summary</h2>
+          <p>Passionate and dedicated software developer with expertise in full-stack web development. Proven track record of delivering high-quality solutions and maintaining exceptional client satisfaction across 120+ completed projects. Specialized in creating responsive, user-friendly web applications using modern technologies and best practices.</p>
+        </div>
+
+        <div class="section">
+          <h2>Professional Experience</h2>
+          
+          <div class="experience-item">
+            <div class="job-title">
+              <h4>Software Developer</h4>
+              <span class="date">2023 - Present</span>
+            </div>
+            <p class="company">Freelance / Self-Employed</p>
+            <ul>
+              <li>Developed and deployed 120+ web applications and websites for diverse clients</li>
+              <li>Maintained 95% client satisfaction rate through quality deliverables and timely communication</li>
+              <li>Specialized in responsive design and modern web technologies</li>
+              <li>Collaborated with clients to understand requirements and deliver customized solutions</li>
+              <li>Implemented best practices for code quality, performance optimization, and security</li>
+            </ul>
+          </div>
+
+          <div class="experience-item">
+            <div class="job-title">
+              <h4>Web Development Intern</h4>
+              <span class="date">2022 - 2023</span>
+            </div>
+            <p class="company">Tech Company Name</p>
+            <ul>
+              <li>Assisted in developing and maintaining company websites</li>
+              <li>Learned and applied modern web development frameworks and tools</li>
+              <li>Participated in code reviews and team collaboration</li>
+              <li>Contributed to improving website performance and user experience</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="section">
+          <h2>Key Projects</h2>
+          
+          <div class="experience-item">
+            <h4>E-commerce Platform</h4>
+            <p>Built a full-stack e-commerce solution with React frontend and Node.js backend, featuring user authentication, payment integration, and admin dashboard.</p>
+          </div>
+
+          <div class="experience-item">
+            <h4>Weather Application</h4>
+            <p>Developed a real-time weather app using HTML, CSS, JavaScript, and OpenWeatherMap API with responsive design and location-based features.</p>
+          </div>
+
+          <div class="experience-item">
+            <h4>Task Management System</h4>
+            <p>Created a comprehensive task management application with local storage, drag-and-drop functionality, and team collaboration features.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="sidebar">
+        <div class="section">
+          <h2>Technical Skills</h2>
+          
+          <h3>Frontend Development</h3>
+          <div class="skills-list">
+            <span class="skill-tag">HTML5</span>
+            <span class="skill-tag">CSS3</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">React</span>
+            <span class="skill-tag">Bootstrap</span>
+            <span class="skill-tag">Responsive Design</span>
+          </div>
+
+          <h3>Backend Development</h3>
+          <div class="skills-list">
+            <span class="skill-tag">Node.js</span>
+            <span class="skill-tag">Express.js</span>
+            <span class="skill-tag">RESTful APIs</span>
+            <span class="skill-tag">MongoDB</span>
+            <span class="skill-tag">MySQL</span>
+          </div>
+
+          <h3>Tools & Technologies</h3>
+          <div class="skills-list">
+            <span class="skill-tag">Git</span>
+            <span class="skill-tag">GitHub</span>
+            <span class="skill-tag">VS Code</span>
+            <span class="skill-tag">Chrome DevTools</span>
+            <span class="skill-tag">Postman</span>
+            <span class="skill-tag">Figma</span>
+          </div>
+        </div>
+
+        <div class="section">
+          <h2>Education</h2>
+          
+          <div class="education-item">
+            <h4>Bachelor of Technology</h4>
+            <p>Computer Science Engineering</p>
+            <p>University Name</p>
+            <p class="date">2020 - 2024</p>
+          </div>
+        </div>
+
+        <div class="section">
+          <h2>Certifications</h2>
+          <ul>
+            <li>Web Development Certification</li>
+            <li>JavaScript Fundamentals</li>
+            <li>React Development Course</li>
+            <li>Git Version Control</li>
+          </ul>
+        </div>
+
+        <div class="section">
+          <h2>Languages</h2>
+          <ul>
+            <li>English - Fluent</li>
+            <li>Hindi - Native</li>
+            <li>Odia - Native</li>
+          </ul>
+        </div>
+
+        <div class="section">
+          <h2>Interests</h2>
+          <ul>
+            <li>Open Source Contribution</li>
+            <li>Technology Blogging</li>
+            <li>Photography</li>
+            <li>Travel</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div style="text-align: center; margin-top: 40px; padding: 20px; background: #1a1a1a; border-radius: 10px;">
+      <a href="Soumya_Resume.pdf" target="_blank" class="btn primary" style="margin-right: 15px;">Download PDF Resume</a>
+      <a href="index.html" class="btn secondary">Back to Portfolio</a>
+    </div>
+  </div>
+</body>
+</html>
+
